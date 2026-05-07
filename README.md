@@ -44,7 +44,7 @@ Platforms must surface contributor names prominently — not buried in graphs no
 2. Add your name to [SIGNATURES.md](./SIGNATURES.md) following the format below
 3. Open a Pull Request titled `Signature: [Your Name]`
 
-Or sign on [Change.org →](https://change.org/p/credit-the-code) *(link active once published)*
+Or sign on [Change.org →](https://c.org/d4tsNSQ2W4)
 
 ---
 

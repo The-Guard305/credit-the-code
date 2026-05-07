@@ -14,7 +14,7 @@ That is all. Your PR will be reviewed and merged within 48 hours.
 
 ## How to Help Spread This
 
-- Share the Change.org petition link
+- Share the Change.org petition link: https://c.org/d4tsNSQ2W4
 - Post the GitHub repo on Hacker News, Reddit, LinkedIn, X/Twitter
 - Add the ATTRIBUTION_TEMPLATE.md to your own projects
 - Reference this petition in your project READMEs
